@@ -1,0 +1,3 @@
+# Keep the Klaviyo tool catalog out of Codex sessions in this project.
+[apps."asdk_app_694421e60cc88191a1e5bb4aa79950e4"]
+enabled = false
