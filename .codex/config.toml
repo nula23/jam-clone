@@ -1,3 +1,7 @@
+# Defer third-party tool descriptions in Code Mode so large catalogs fit.
+[features]
+code_mode_only_strict_3p_tools = true
+
 # Keep the Klaviyo tool catalog out of Codex sessions in this project.
 [apps."asdk_app_694421e60cc88191a1e5bb4aa79950e4"]
 enabled = false
